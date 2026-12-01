@@ -1,4 +1,4 @@
-CC := gcc
+CC := arm-tpse2-linux-musleabihf-gcc
 
 TARGET := bin/emclaw
 SRC := src/main.c src/functions.c

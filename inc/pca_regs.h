@@ -34,7 +34,7 @@
 #define LED3_OFF_L  0x14
 #define LED3_OFF_H  0x15
 
-#define MAX_PWM 2400
-#define MIN_PWM 650
+#define MAX_PWM 2350
+#define MIN_PWM 510
 
 #endif
